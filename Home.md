@@ -18,6 +18,8 @@ To create a plant, the user navigates through a wizard made up of five steps to 
 The user can edit a plant using the wizard and save the data in any of the wizard’s steps.
 The app validates that the user has entered at least a name for the plant.
 
+![text](http://i.imgur.com/3XN6hib.gif)
+
 Showing a plant’s data
 The images are shown using a carousel.
 The flavors and plagues info are shown with images.
