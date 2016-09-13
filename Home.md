@@ -6,12 +6,12 @@ The development of this app started when I was looking for an idea for the final
 
 Every time an entity is created, the app checks if that entity name already exists. It cannot persist an entity with the same name.
 
-Garden
-One garden contains plants, irrigations and charts.
-To start using the app, the user should create a garden.
-A garden can not be deleted if it contains plants.
-It can filter the plants list using the search view.
-The humidity and temperature showed at the garden are from the weather api.
+* **Garden**
+ * One garden contains plants, irrigations and charts.
+ * To start using the app, the user should create a garden.
+ * A garden can not be deleted if it contains plants.
+ * It can filter the plants list using the search view.
+ * The humidity and temperature showed at the garden are from the weather api.
 
 Plant
 To create a plant, the user navigates through a wizard made up of five steps to enter the main data, images, attributes, plagues and description.
